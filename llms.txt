@@ -1,0 +1,24 @@
+# @eternl/primitives
+
+> Shared primitive domain type aliases for Eternl packages. Visibility: public. License: Apache-2.0.
+
+## Docs
+
+- [`README.md`](./README.md)
+- [`CHANGELOG.md`](./CHANGELOG.md)
+- [`package.json`](./package.json)
+
+## Entry Points
+
+- [`@eternl/primitives`](./dist/index.d.mts)
+- [`@eternl/primitives/address`](./dist/address.d.mts)
+- [`@eternl/primitives/asset`](./dist/asset.d.mts)
+- [`@eternl/primitives/chain`](./dist/chain.d.mts)
+- [`@eternl/primitives/crypto`](./dist/crypto.d.mts)
+- [`@eternl/primitives/governance`](./dist/governance.d.mts)
+- [`@eternl/primitives/tx`](./dist/tx.d.mts)
+
+## Optional
+
+- [`LICENSE`](./LICENSE)
+- [`dist/`](./dist/)

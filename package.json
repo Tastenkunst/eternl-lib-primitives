@@ -1,0 +1,81 @@
+{
+  "name": "@eternl/primitives",
+  "version": "0.67.0",
+  "description": "Shared primitive domain type aliases for Eternl packages.",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tastenkunst/eternl-lib-primitives.git"
+  },
+  "homepage": "https://github.com/Tastenkunst/eternl-lib-primitives#readme",
+  "bugs": "https://github.com/Tastenkunst/eternl-lib-primitives/issues",
+  "packageManager": "pnpm@10.29.3",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.mts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.mts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    },
+    "./address": {
+      "types": "./dist/address.d.mts",
+      "import": "./dist/address.mjs",
+      "require": "./dist/address.cjs"
+    },
+    "./asset": {
+      "types": "./dist/asset.d.mts",
+      "import": "./dist/asset.mjs",
+      "require": "./dist/asset.cjs"
+    },
+    "./chain": {
+      "types": "./dist/chain.d.mts",
+      "import": "./dist/chain.mjs",
+      "require": "./dist/chain.cjs"
+    },
+    "./crypto": {
+      "types": "./dist/crypto.d.mts",
+      "import": "./dist/crypto.mjs",
+      "require": "./dist/crypto.cjs"
+    },
+    "./governance": {
+      "types": "./dist/governance.d.mts",
+      "import": "./dist/governance.mjs",
+      "require": "./dist/governance.cjs"
+    },
+    "./tx": {
+      "types": "./dist/tx.d.mts",
+      "import": "./dist/tx.mjs",
+      "require": "./dist/tx.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "NOTICE",
+    "llms.txt"
+  ],
+  "scripts": {
+    "build": "tsdown",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "test:package": "node scripts/test-package.mjs",
+    "llms:generate": "node scripts/generate-llms.mjs",
+    "llms:check": "node scripts/generate-llms.mjs --check",
+    "changeset": "changeset",
+    "version-packages": "changeset version"
+  },
+  "devDependencies": {
+    "@changesets/cli": "3.0.3",
+    "@types/node": "26.6.6",
+    "tsdown": "0.23.1",
+    "typescript": "7.0.2",
+    "vitest": "5.1.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
